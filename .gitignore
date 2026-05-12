@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+app.py
+Dockerfile
+.dockerignore
+fly.toml
+requirements.txt
+run.sh
+README.md
